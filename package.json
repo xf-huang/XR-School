@@ -1,12 +1,13 @@
 {
-  "name": "webxr-first-steps-react",
+  "name": "XR-School",
   "private": true,
+  "version": "1.0.0",
   "scripts": {
     "build": "webpack --mode production",
     "dev": "webpack serve --mode development",
     "format": "prettier --write ./src/**/*"
   },
-  "author": "Felix Zhang <fe1ix@meta.com>",
+  "author": "Xiaofeng Huang <xf-huang@foxmail.com>",
   "license": "MIT",
   "dependencies": {
     "@react-three/drei": "^9.115.0",
